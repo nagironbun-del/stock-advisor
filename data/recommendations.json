@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:51:02.333103+09:00",
-  "generated_at_utc": "2026-12-15T16:51:09.408250+00:00",
+  "generated_at": "2026-12-16T19:13:33.636781+09:00",
+  "generated_at_utc": "2026-12-16T10:13:37.521979+00:00",
   "weights": {
     "trend": 25,
     "rsi": 20,
@@ -14,283 +14,151 @@
     "JP": {
       "top": [
         {
-          "ticker": "7267.T",
-          "price": 1854.5,
-          "change_pct": 3.03,
-          "avg_volume_20d": 13090685,
-          "turnover_proxy": 24276675332,
-          "total_score": 65.2,
+          "ticker": "9984.T",
+          "price": 3766.0,
+          "change_pct": 7.23,
+          "avg_volume_20d": 92302530,
+          "turnover_proxy": 347611327980,
+          "total_score": 57.8,
           "indicators": {
-            "rsi": 56.6,
-            "sma25": 1813.82,
-            "sma75": 1746.79,
-            "macd_hist": 0.95,
-            "bb_upper": 1885.3,
-            "bb_lower": 1733.4
-          },
-          "scores": {
-            "trend": 80,
-            "rsi": 55,
-            "macd": 95,
-            "bollinger": 35,
-            "volume": 45,
-            "momentum": 55
-          },
-          "notes": {
-            "trend": "上昇トレンド",
-            "rsi": "中立 (RSI=56.6)",
-            "macd": "MACDゴールデンクロス発生",
-            "bollinger": "BB上半分 (やや過熱)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン -1.1%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "6920.T",
-          "price": 38720.0,
-          "change_pct": 6.49,
-          "avg_volume_20d": 5918590,
-          "turnover_proxy": 229167804800,
-          "total_score": 60.8,
-          "indicators": {
-            "rsi": 56.0,
-            "sma25": 34721.8,
-            "sma75": 37376.47,
-            "macd_hist": 598.564,
-            "bb_upper": 40524.33,
-            "bb_lower": 28562.17
+            "rsi": 54.8,
+            "sma25": 3316.6,
+            "sma75": 4699.65,
+            "macd_hist": 123.941,
+            "bb_upper": 3759.42,
+            "bb_lower": 2748.38
           },
           "scores": {
             "trend": 60,
             "rsi": 55,
             "macd": 75,
-            "bollinger": 35,
+            "bollinger": 15,
             "volume": 60,
             "momentum": 85
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=56.0)",
+            "rsi": "中立 (RSI=54.8)",
             "macd": "MACD強気拡大中",
-            "bollinger": "BB上半分 (やや過熱)",
+            "bollinger": "BB上限タッチ (過熱)",
             "volume": "出来高やや増 (1.0倍)",
-            "momentum": "5日リターン +5.6%"
+            "momentum": "5日リターン +14.1%"
           },
           "market": "JP"
         },
         {
-          "ticker": "9984.T",
-          "price": 3512.0,
-          "change_pct": 5.85,
-          "avg_volume_20d": 88775475,
-          "turnover_proxy": 311779468200,
-          "total_score": 59.2,
+          "ticker": "6920.T",
+          "price": 36720.0,
+          "change_pct": -2.05,
+          "avg_volume_20d": 6023560,
+          "turnover_proxy": 221185123200,
+          "total_score": 57.8,
           "indicators": {
-            "rsi": 49.5,
-            "sma25": 3316.36,
-            "sma75": 4736.65,
-            "macd_hist": 108.424,
-            "bb_upper": 3658.95,
-            "bb_lower": 2790.75
-          },
-          "scores": {
-            "trend": 60,
-            "rsi": 55,
-            "macd": 75,
-            "bollinger": 35,
-            "volume": 45,
-            "momentum": 85
-          },
-          "notes": {
-            "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=49.5)",
-            "macd": "MACD強気拡大中",
-            "bollinger": "BB上半分 (やや過熱)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン +12.3%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "9433.T",
-          "price": 2850.0,
-          "change_pct": -0.4,
-          "avg_volume_20d": 10712820,
-          "turnover_proxy": 30531537000,
-          "total_score": 59.2,
-          "indicators": {
-            "rsi": 51.2,
-            "sma25": 2840.32,
-            "sma75": 2888.46,
-            "macd_hist": 6.688,
-            "bb_upper": 2976.8,
-            "bb_lower": 2709.2
-          },
-          "scores": {
-            "trend": 60,
-            "rsi": 55,
-            "macd": 75,
-            "bollinger": 55,
-            "volume": 45,
-            "momentum": 55
-          },
-          "notes": {
-            "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=51.2)",
-            "macd": "MACD強気拡大中",
-            "bollinger": "BB中央付近",
-            "volume": "出来高並 (0.8倍)",
-            "momentum": "5日リターン +0.2%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "4502.T",
-          "price": 7255.0,
-          "change_pct": 2.15,
-          "avg_volume_20d": 5328825,
-          "turnover_proxy": 38660625375,
-          "total_score": 58.2,
-          "indicators": {
-            "rsi": 59.4,
-            "sma25": 7082.64,
-            "sma75": 6334.05,
-            "macd_hist": -40.994,
-            "bb_upper": 7510.49,
-            "bb_lower": 6827.11
-          },
-          "scores": {
-            "trend": 80,
-            "rsi": 55,
-            "macd": 45,
-            "bollinger": 55,
-            "volume": 45,
-            "momentum": 55
-          },
-          "notes": {
-            "trend": "上昇トレンド",
-            "rsi": "中立 (RSI=59.4)",
-            "macd": "MACD弱気だが収束中",
-            "bollinger": "BB中央付近",
-            "volume": "出来高並 (0.7倍)",
-            "momentum": "5日リターン -1.7%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "7203.T",
-          "price": 3450.0,
-          "change_pct": 2.53,
-          "avg_volume_20d": 19184660,
-          "turnover_proxy": 66187077000,
-          "total_score": 55.2,
-          "indicators": {
-            "rsi": 58.6,
-            "sma25": 3408.32,
-            "sma75": 3152.65,
-            "macd_hist": -13.873,
-            "bb_upper": 3494.48,
-            "bb_lower": 3309.72
-          },
-          "scores": {
-            "trend": 80,
-            "rsi": 55,
-            "macd": 45,
-            "bollinger": 35,
-            "volume": 45,
-            "momentum": 55
-          },
-          "notes": {
-            "trend": "上昇トレンド",
-            "rsi": "中立 (RSI=58.6)",
-            "macd": "MACD弱気だが収束中",
-            "bollinger": "BB上半分 (やや過熱)",
-            "volume": "出来高並 (0.8倍)",
-            "momentum": "5日リターン -1.0%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "6981.T",
-          "price": 5269.0,
-          "change_pct": 3.25,
-          "avg_volume_20d": 21406585,
-          "turnover_proxy": 112791296365,
-          "total_score": 54.2,
-          "indicators": {
-            "rsi": 45.8,
-            "sma25": 5235.92,
-            "sma75": 6553.08,
-            "macd_hist": 56.795,
-            "bb_upper": 5938.27,
-            "bb_lower": 4545.03
+            "rsi": 51.1,
+            "sma25": 34991.4,
+            "sma75": 37435.8,
+            "macd_hist": 395.813,
+            "bb_upper": 40839.34,
+            "bb_lower": 29414.16
           },
           "scores": {
             "trend": 60,
             "rsi": 55,
             "macd": 60,
             "bollinger": 55,
-            "volume": 45,
-            "momentum": 35
+            "volume": 60,
+            "momentum": 55
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=45.8)",
+            "rsi": "中立 (RSI=51.1)",
             "macd": "MACD強気だが鈍化",
             "bollinger": "BB中央付近",
-            "volume": "出来高並 (0.7倍)",
-            "momentum": "5日リターン -3.4%"
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "6501.T",
-          "price": 5415.0,
-          "change_pct": 2.05,
-          "avg_volume_20d": 11761430,
-          "turnover_proxy": 63688143450,
-          "total_score": 54.2,
-          "indicators": {
-            "rsi": 52.6,
-            "sma25": 5195.24,
-            "sma75": 5342.45,
-            "macd_hist": 18.159,
-            "bb_upper": 5936.76,
-            "bb_lower": 4605.44
-          },
-          "scores": {
-            "trend": 60,
-            "rsi": 55,
-            "macd": 60,
-            "bollinger": 55,
-            "volume": 45,
-            "momentum": 35
-          },
-          "notes": {
-            "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=52.6)",
-            "macd": "MACD強気だが鈍化",
-            "bollinger": "BB中央付近",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン -4.2%"
+            "volume": "出来高やや増 (1.1倍)",
+            "momentum": "5日リターン +0.1%"
           },
           "market": "JP"
         },
         {
           "ticker": "6503.T",
-          "price": 4785.0,
-          "change_pct": 1.06,
-          "avg_volume_20d": 6565755,
-          "turnover_proxy": 31417137675,
+          "price": 4853.0,
+          "change_pct": -0.1,
+          "avg_volume_20d": 6561990,
+          "turnover_proxy": 31845337470,
+          "total_score": 56.2,
+          "indicators": {
+            "rsi": 51.4,
+            "sma25": 4765.72,
+            "sma75": 4979.33,
+            "macd_hist": 8.605,
+            "bb_upper": 5157.82,
+            "bb_lower": 4372.48
+          },
+          "scores": {
+            "trend": 60,
+            "rsi": 55,
+            "macd": 60,
+            "bollinger": 55,
+            "volume": 45,
+            "momentum": 55
+          },
+          "notes": {
+            "trend": "短期反発・押し目",
+            "rsi": "中立 (RSI=51.4)",
+            "macd": "MACD強気だが鈍化",
+            "bollinger": "BB中央付近",
+            "volume": "出来高並 (0.8倍)",
+            "momentum": "5日リターン -0.4%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "9432.T",
+          "price": 173.3,
+          "change_pct": -1.25,
+          "avg_volume_20d": 178410225,
+          "turnover_proxy": 30918492536,
+          "total_score": 56.2,
+          "indicators": {
+            "rsi": 54.2,
+            "sma25": 170.49,
+            "sma75": 171.16,
+            "macd_hist": 0.512,
+            "bb_upper": 177.94,
+            "bb_lower": 164.63
+          },
+          "scores": {
+            "trend": 60,
+            "rsi": 55,
+            "macd": 60,
+            "bollinger": 55,
+            "volume": 45,
+            "momentum": 55
+          },
+          "notes": {
+            "trend": "短期反発・押し目",
+            "rsi": "中立 (RSI=54.2)",
+            "macd": "MACD強気だが鈍化",
+            "bollinger": "BB中央付近",
+            "volume": "出来高並 (1.0倍)",
+            "momentum": "5日リターン -1.4%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "6981.T",
+          "price": 5281.0,
+          "change_pct": 0.78,
+          "avg_volume_20d": 20893710,
+          "turnover_proxy": 110339682510,
           "total_score": 54.2,
           "indicators": {
-            "rsi": 48.7,
-            "sma25": 4766.56,
-            "sma75": 4998.09,
-            "macd_hist": 10.835,
-            "bb_upper": 5139.06,
-            "bb_lower": 4340.14
+            "rsi": 46.1,
+            "sma25": 5248.48,
+            "sma75": 6504.89,
+            "macd_hist": 41.745,
+            "bb_upper": 5926.61,
+            "bb_lower": 4638.19
           },
           "scores": {
             "trend": 60,
@@ -302,28 +170,94 @@
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=48.7)",
+            "rsi": "中立 (RSI=46.1)",
             "macd": "MACD強気だが鈍化",
             "bollinger": "BB中央付近",
+            "volume": "出来高並 (0.7倍)",
+            "momentum": "5日リターン -2.1%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "6758.T",
+          "price": 4020.0,
+          "change_pct": -3.16,
+          "avg_volume_20d": 18034060,
+          "turnover_proxy": 72496921200,
+          "total_score": 54.0,
+          "indicators": {
+            "rsi": 39.1,
+            "sma25": 4276.24,
+            "sma75": 4004.35,
+            "macd_hist": -42.097,
+            "bb_upper": 4535.89,
+            "bb_lower": 4012.21
+          },
+          "scores": {
+            "trend": 50,
+            "rsi": 75,
+            "macd": 25,
+            "bollinger": 90,
+            "volume": 45,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "もみ合い",
+            "rsi": "やや売られすぎ (RSI=39.1)",
+            "macd": "MACD弱気拡大中",
+            "bollinger": "BB下限タッチ (反発期待)",
+            "volume": "出来高並 (0.9倍)",
+            "momentum": "5日リターン -4.3%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "8001.T",
+          "price": 2189.5,
+          "change_pct": -2.47,
+          "avg_volume_20d": 13433840,
+          "turnover_proxy": 29413392680,
+          "total_score": 54.0,
+          "indicators": {
+            "rsi": 37.0,
+            "sma25": 2309.66,
+            "sma75": 2264.9,
+            "macd_hist": -14.285,
+            "bb_upper": 2387.85,
+            "bb_lower": 2193.4
+          },
+          "scores": {
+            "trend": 50,
+            "rsi": 75,
+            "macd": 25,
+            "bollinger": 90,
+            "volume": 45,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "もみ合い",
+            "rsi": "やや売られすぎ (RSI=37.0)",
+            "macd": "MACD弱気拡大中",
+            "bollinger": "BB下限タッチ (反発期待)",
             "volume": "出来高並 (0.8倍)",
-            "momentum": "5日リターン -3.2%"
+            "momentum": "5日リターン -4.3%"
           },
           "market": "JP"
         },
         {
           "ticker": "8766.T",
-          "price": 555.4,
-          "change_pct": -4.83,
-          "avg_volume_20d": 84106015,
-          "turnover_proxy": 46712482784,
+          "price": 542.2,
+          "change_pct": -0.26,
+          "avg_volume_20d": 85942470,
+          "turnover_proxy": 46598008283,
           "total_score": 53.5,
           "indicators": {
-            "rsi": 37.8,
-            "sma25": 590.03,
-            "sma75": 552.98,
-            "macd_hist": -4.955,
-            "bb_upper": 616.62,
-            "bb_lower": 563.34
+            "rsi": 34.0,
+            "sma25": 586.73,
+            "sma75": 554.61,
+            "macd_hist": -7.807,
+            "bb_upper": 624.29,
+            "bb_lower": 546.1
           },
           "scores": {
             "trend": 50,
@@ -335,11 +269,77 @@
           },
           "notes": {
             "trend": "もみ合い",
-            "rsi": "やや売られすぎ (RSI=37.8)",
+            "rsi": "やや売られすぎ (RSI=34.0)",
             "macd": "MACD弱気拡大中",
             "bollinger": "BB下限タッチ (反発期待)",
-            "volume": "出来高やや増 (1.0倍)",
-            "momentum": "5日リターン -6.7%"
+            "volume": "出来高やや増 (1.1倍)",
+            "momentum": "5日リターン -8.0%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "9983.T",
+          "price": 75530.0,
+          "change_pct": -1.79,
+          "avg_volume_20d": 1258895,
+          "turnover_proxy": 95084339350,
+          "total_score": 51.0,
+          "indicators": {
+            "rsi": 39.7,
+            "sma25": 81409.6,
+            "sma75": 75404.61,
+            "macd_hist": -998.643,
+            "bb_upper": 88463.52,
+            "bb_lower": 73967.48
+          },
+          "scores": {
+            "trend": 50,
+            "rsi": 75,
+            "macd": 25,
+            "bollinger": 70,
+            "volume": 45,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "もみ合い",
+            "rsi": "やや売られすぎ (RSI=39.7)",
+            "macd": "MACD弱気拡大中",
+            "bollinger": "BB下半分 (買い候補)",
+            "volume": "出来高並 (0.9倍)",
+            "momentum": "5日リターン -4.2%"
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "8035.T",
+          "price": 8116.0,
+          "change_pct": 3.77,
+          "avg_volume_20d": 21976470,
+          "turnover_proxy": 178361030520,
+          "total_score": 50.8,
+          "indicators": {
+            "rsi": 44.4,
+            "sma25": 8511.2,
+            "sma75": 9910.77,
+            "macd_hist": 0.448,
+            "bb_upper": 9265.21,
+            "bb_lower": 7463.99
+          },
+          "scores": {
+            "trend": 10,
+            "rsi": 55,
+            "macd": 95,
+            "bollinger": 55,
+            "volume": 45,
+            "momentum": 55
+          },
+          "notes": {
+            "trend": "強い下降トレンド",
+            "rsi": "中立 (RSI=44.4)",
+            "macd": "MACDゴールデンクロス発生",
+            "bollinger": "BB中央付近",
+            "volume": "出来高並 (0.9倍)",
+            "momentum": "5日リターン +0.5%"
           },
           "market": "JP"
         }
@@ -349,85 +349,19 @@
     "US": {
       "top": [
         {
-          "ticker": "ORCL",
-          "price": 109.12,
-          "change_pct": 10.67,
-          "avg_volume_20d": 34499429,
-          "turnover_proxy": 3764577787,
-          "total_score": 67.8,
-          "indicators": {
-            "rsi": 50.2,
-            "sma25": 108.71,
-            "sma75": 128.37,
-            "macd_hist": 0.814,
-            "bb_upper": 118.18,
-            "bb_lower": 91.81
-          },
-          "scores": {
-            "trend": 60,
-            "rsi": 55,
-            "macd": 95,
-            "bollinger": 55,
-            "volume": 60,
-            "momentum": 85
-          },
-          "notes": {
-            "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=50.2)",
-            "macd": "MACDゴールデンクロス発生",
-            "bollinger": "BB中央付近",
-            "volume": "出来高やや増 (1.2倍)",
-            "momentum": "5日リターン +12.3%"
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "NET",
-          "price": 341.1,
-          "change_pct": 9.49,
-          "avg_volume_20d": 5605121,
-          "turnover_proxy": 1911906926,
-          "total_score": 61.0,
-          "indicators": {
-            "rsi": 54.1,
-            "sma25": 319.77,
-            "sma75": 318.65,
-            "macd_hist": -1.172,
-            "bb_upper": 389.98,
-            "bb_lower": 255.58
-          },
-          "scores": {
-            "trend": 95,
-            "rsi": 55,
-            "macd": 45,
-            "bollinger": 55,
-            "volume": 75,
-            "momentum": 15
-          },
-          "notes": {
-            "trend": "強い上昇トレンド (パーフェクトオーダー)",
-            "rsi": "中立 (RSI=54.1)",
-            "macd": "MACD弱気だが収束中",
-            "bollinger": "BB中央付近",
-            "volume": "出来高増加 (1.7倍)",
-            "momentum": "5日リターン -9.3%"
-          },
-          "market": "US"
-        },
-        {
           "ticker": "MU",
-          "price": 771.79,
-          "change_pct": 4.35,
-          "avg_volume_20d": 38290054,
-          "turnover_proxy": 29551880359,
+          "price": 739.65,
+          "change_pct": -2.26,
+          "avg_volume_20d": 39434924,
+          "turnover_proxy": 29168043128,
           "total_score": 60.8,
           "indicators": {
-            "rsi": 53.0,
-            "sma25": 712.42,
-            "sma75": 875.84,
-            "macd_hist": 16.401,
-            "bb_upper": 799.58,
-            "bb_lower": 598.26
+            "rsi": 50.1,
+            "sma25": 710.88,
+            "sma75": 877.98,
+            "macd_hist": 14.813,
+            "bb_upper": 791.52,
+            "bb_lower": 601.04
           },
           "scores": {
             "trend": 60,
@@ -439,28 +373,28 @@
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=53.0)",
+            "rsi": "中立 (RSI=50.1)",
             "macd": "MACD強気拡大中",
             "bollinger": "BB上半分 (やや過熱)",
             "volume": "出来高やや増 (1.1倍)",
-            "momentum": "5日リターン +16.0%"
+            "momentum": "5日リターン +9.1%"
           },
           "market": "US"
         },
         {
           "ticker": "AVGO",
-          "price": 355.6,
-          "change_pct": 2.15,
-          "avg_volume_20d": 31651821,
-          "turnover_proxy": 11255400511,
+          "price": 348.12,
+          "change_pct": -0.76,
+          "avg_volume_20d": 32783262,
+          "turnover_proxy": 11412509181,
           "total_score": 60.8,
           "indicators": {
-            "rsi": 58.6,
-            "sma25": 331.2,
-            "sma75": 341.55,
-            "macd_hist": 4.055,
-            "bb_upper": 365.85,
-            "bb_lower": 289.96
+            "rsi": 56.4,
+            "sma25": 329.76,
+            "sma75": 341.71,
+            "macd_hist": 3.035,
+            "bb_upper": 362.56,
+            "bb_lower": 291.03
           },
           "scores": {
             "trend": 60,
@@ -472,28 +406,28 @@
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=58.6)",
+            "rsi": "中立 (RSI=56.4)",
             "macd": "MACD強気拡大中",
             "bollinger": "BB上半分 (やや過熱)",
-            "volume": "出来高やや増 (1.3倍)",
-            "momentum": "5日リターン +14.0%"
+            "volume": "出来高やや増 (1.4倍)",
+            "momentum": "5日リターン +12.2%"
           },
           "market": "US"
         },
         {
           "ticker": "PLTR",
-          "price": 180.16,
-          "change_pct": 2.43,
-          "avg_volume_20d": 19559287,
-          "turnover_proxy": 3523803179,
-          "total_score": 54.2,
+          "price": 175.89,
+          "change_pct": -2.19,
+          "avg_volume_20d": 19985241,
+          "turnover_proxy": 3515204088,
+          "total_score": 56.2,
           "indicators": {
-            "rsi": 53.4,
-            "sma25": 170.7,
-            "sma75": 180.59,
-            "macd_hist": 1.301,
-            "bb_upper": 196.42,
-            "bb_lower": 146.21
+            "rsi": 50.2,
+            "sma25": 170.26,
+            "sma75": 180.67,
+            "macd_hist": 1.559,
+            "bb_upper": 195.52,
+            "bb_lower": 145.13
           },
           "scores": {
             "trend": 60,
@@ -501,131 +435,98 @@
             "macd": 60,
             "bollinger": 55,
             "volume": 45,
-            "momentum": 35
+            "momentum": 55
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=53.4)",
+            "rsi": "中立 (RSI=50.2)",
             "macd": "MACD強気だが鈍化",
             "bollinger": "BB中央付近",
             "volume": "出来高並 (0.8倍)",
-            "momentum": "5日リターン -2.3%"
+            "momentum": "5日リターン -0.9%"
           },
           "market": "US"
         },
         {
-          "ticker": "BRK-B",
-          "price": 553.76,
-          "change_pct": -1.36,
-          "avg_volume_20d": 4341868,
-          "turnover_proxy": 2404331495,
-          "total_score": 54.0,
+          "ticker": "V",
+          "price": 428.69,
+          "change_pct": -0.17,
+          "avg_volume_20d": 6703935,
+          "turnover_proxy": 2873910297,
+          "total_score": 55.8,
           "indicators": {
-            "rsi": 37.5,
-            "sma25": 576.2,
-            "sma75": 540.71,
-            "macd_hist": -4.004,
-            "bb_upper": 588.73,
-            "bb_lower": 557.06
+            "rsi": 55.0,
+            "sma25": 424.25,
+            "sma75": 398.17,
+            "macd_hist": -0.556,
+            "bb_upper": 446.02,
+            "bb_lower": 403.0
           },
           "scores": {
-            "trend": 50,
-            "rsi": 75,
+            "trend": 80,
+            "rsi": 55,
             "macd": 25,
-            "bollinger": 90,
-            "volume": 45,
-            "momentum": 35
+            "bollinger": 55,
+            "volume": 60,
+            "momentum": 55
           },
           "notes": {
-            "trend": "もみ合い",
-            "rsi": "やや売られすぎ (RSI=37.5)",
+            "trend": "上昇トレンド",
+            "rsi": "中立 (RSI=55.0)",
             "macd": "MACD弱気拡大中",
-            "bollinger": "BB下限タッチ (反発期待)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン -4.1%"
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "JNJ",
-          "price": 254.93,
-          "change_pct": -1.78,
-          "avg_volume_20d": 7988829,
-          "turnover_proxy": 2036592245,
-          "total_score": 54.0,
-          "indicators": {
-            "rsi": 36.2,
-            "sma25": 270.15,
-            "sma75": 266.55,
-            "macd_hist": -1.768,
-            "bb_upper": 279.86,
-            "bb_lower": 254.91
-          },
-          "scores": {
-            "trend": 50,
-            "rsi": 75,
-            "macd": 25,
-            "bollinger": 90,
-            "volume": 45,
-            "momentum": 35
-          },
-          "notes": {
-            "trend": "もみ合い",
-            "rsi": "やや売られすぎ (RSI=36.2)",
-            "macd": "MACD弱気拡大中",
-            "bollinger": "BB下限タッチ (反発期待)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン -4.8%"
+            "bollinger": "BB中央付近",
+            "volume": "出来高やや増 (1.0倍)",
+            "momentum": "5日リターン -1.1%"
           },
           "market": "US"
         },
         {
           "ticker": "META",
-          "price": 672.75,
-          "change_pct": 2.06,
-          "avg_volume_20d": 14993440,
-          "turnover_proxy": 10086836860,
-          "total_score": 53.2,
+          "price": 659.14,
+          "change_pct": -4.03,
+          "avg_volume_20d": 15327427,
+          "turnover_proxy": 10102921083,
+          "total_score": 54.8,
           "indicators": {
-            "rsi": 57.5,
-            "sma25": 631.25,
-            "sma75": 660.77,
-            "macd_hist": 6.686,
-            "bb_upper": 692.78,
-            "bb_lower": 569.41
+            "rsi": 54.6,
+            "sma25": 629.98,
+            "sma75": 659.49,
+            "macd_hist": 6.857,
+            "bb_upper": 687.25,
+            "bb_lower": 570.25
           },
           "scores": {
             "trend": 60,
             "rsi": 55,
             "macd": 60,
             "bollinger": 35,
-            "volume": 45,
+            "volume": 60,
             "momentum": 55
           },
           "notes": {
             "trend": "短期反発・押し目",
-            "rsi": "中立 (RSI=57.5)",
+            "rsi": "中立 (RSI=54.6)",
             "macd": "MACD強気だが鈍化",
             "bollinger": "BB上半分 (やや過熱)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン +1.9%"
+            "volume": "出来高やや増 (1.0倍)",
+            "momentum": "5日リターン +1.4%"
           },
           "market": "US"
         },
         {
           "ticker": "AAPL",
-          "price": 330.05,
-          "change_pct": -0.79,
-          "avg_volume_20d": 40537940,
-          "turnover_proxy": 13379546651,
-          "total_score": 52.0,
+          "price": 332.67,
+          "change_pct": -1.77,
+          "avg_volume_20d": 41867584,
+          "turnover_proxy": 13928089831,
+          "total_score": 54.0,
           "indicators": {
-            "rsi": 34.6,
-            "sma25": 349.14,
-            "sma75": 340.63,
-            "macd_hist": -2.708,
-            "bb_upper": 363.11,
-            "bb_lower": 332.98
+            "rsi": 36.3,
+            "sma25": 349.95,
+            "sma75": 340.49,
+            "macd_hist": -2.256,
+            "bb_upper": 361.75,
+            "bb_lower": 336.6
           },
           "scores": {
             "trend": 50,
@@ -633,48 +534,147 @@
             "macd": 25,
             "bollinger": 90,
             "volume": 45,
-            "momentum": 15
-          },
-          "notes": {
-            "trend": "もみ合い",
-            "rsi": "やや売られすぎ (RSI=34.6)",
-            "macd": "MACD弱気拡大中",
-            "bollinger": "BB下限タッチ (反発期待)",
-            "volume": "出来高並 (0.9倍)",
-            "momentum": "5日リターン -6.8%"
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "WMT",
-          "price": 121.51,
-          "change_pct": -0.88,
-          "avg_volume_20d": 23141935,
-          "turnover_proxy": 2812092229,
-          "total_score": 52.0,
-          "indicators": {
-            "rsi": 38.5,
-            "sma25": 126.88,
-            "sma75": 117.43,
-            "macd_hist": -1.106,
-            "bb_upper": 132.91,
-            "bb_lower": 121.03
-          },
-          "scores": {
-            "trend": 50,
-            "rsi": 75,
-            "macd": 25,
-            "bollinger": 90,
-            "volume": 25,
             "momentum": 35
           },
           "notes": {
             "trend": "もみ合い",
-            "rsi": "やや売られすぎ (RSI=38.5)",
+            "rsi": "やや売られすぎ (RSI=36.3)",
             "macd": "MACD弱気拡大中",
             "bollinger": "BB下限タッチ (反発期待)",
-            "volume": "出来高低調 (0.7倍)",
-            "momentum": "5日リターン -3.6%"
+            "volume": "出来高並 (1.0倍)",
+            "momentum": "5日リターン -4.8%"
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "ORCL",
+          "price": 98.6,
+          "change_pct": 1.46,
+          "avg_volume_20d": 36759246,
+          "turnover_proxy": 3624461668,
+          "total_score": 53.8,
+          "indicators": {
+            "rsi": 39.1,
+            "sma25": 109.14,
+            "sma75": 128.92,
+            "macd_hist": -0.096,
+            "bb_upper": 120.02,
+            "bb_lower": 90.97
+          },
+          "scores": {
+            "trend": 25,
+            "rsi": 75,
+            "macd": 45,
+            "bollinger": 70,
+            "volume": 60,
+            "momentum": 70
+          },
+          "notes": {
+            "trend": "下降トレンド",
+            "rsi": "やや売られすぎ (RSI=39.1)",
+            "macd": "MACD弱気だが収束中",
+            "bollinger": "BB下半分 (買い候補)",
+            "volume": "出来高やや増 (1.4倍)",
+            "momentum": "5日リターン +4.0%"
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "BAC",
+          "price": 44.26,
+          "change_pct": -2.36,
+          "avg_volume_20d": 43500293,
+          "turnover_proxy": 1925322910,
+          "total_score": 52.2,
+          "indicators": {
+            "rsi": 22.7,
+            "sma25": 48.02,
+            "sma75": 52.56,
+            "macd_hist": -0.205,
+            "bb_upper": 50.26,
+            "bb_lower": 44.61
+          },
+          "scores": {
+            "trend": 25,
+            "rsi": 90,
+            "macd": 25,
+            "bollinger": 90,
+            "volume": 60,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "下降トレンド",
+            "rsi": "売られすぎ (RSI=22.7)",
+            "macd": "MACD弱気拡大中",
+            "bollinger": "BB下限タッチ (反発期待)",
+            "volume": "出来高やや増 (1.3倍)",
+            "momentum": "5日リターン -4.9%"
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "ASML",
+          "price": 1271.57,
+          "change_pct": -3.16,
+          "avg_volume_20d": 1833952,
+          "turnover_proxy": 2331999072,
+          "total_score": 51.8,
+          "indicators": {
+            "rsi": 39.7,
+            "sma25": 1366.39,
+            "sma75": 1572.4,
+            "macd_hist": 4.812,
+            "bb_upper": 1415.79,
+            "bb_lower": 1245.41
+          },
+          "scores": {
+            "trend": 25,
+            "rsi": 75,
+            "macd": 60,
+            "bollinger": 70,
+            "volume": 45,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "下降トレンド",
+            "rsi": "やや売られすぎ (RSI=39.7)",
+            "macd": "MACD強気だが鈍化",
+            "bollinger": "BB下半分 (買い候補)",
+            "volume": "出来高並 (0.9倍)",
+            "momentum": "5日リターン -4.6%"
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "BRK-B",
+          "price": 561.38,
+          "change_pct": 0.12,
+          "avg_volume_20d": 4591257,
+          "turnover_proxy": 2577440298,
+          "total_score": 51.5,
+          "indicators": {
+            "rsi": 43.0,
+            "sma25": 577.06,
+            "sma75": 540.06,
+            "macd_hist": -3.581,
+            "bb_upper": 590.38,
+            "bb_lower": 559.31
+          },
+          "scores": {
+            "trend": 50,
+            "rsi": 55,
+            "macd": 25,
+            "bollinger": 90,
+            "volume": 60,
+            "momentum": 35
+          },
+          "notes": {
+            "trend": "もみ合い",
+            "rsi": "中立 (RSI=43.0)",
+            "macd": "MACD弱気拡大中",
+            "bollinger": "BB下限タッチ (反発期待)",
+            "volume": "出来高やや増 (1.0倍)",
+            "momentum": "5日リターン -2.6%"
           },
           "market": "US"
         }
